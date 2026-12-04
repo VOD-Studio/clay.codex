@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Clay Dark</string>
+	<key>settings</key>
+	<array>
+		<dict>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#cccccc</string>
+				<key>background</key>
+				<string>#121212</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Identifiers and definitions</string>
+			<key>scope</key>
+			<string>variable, entity.name.namespace, entity.name.module, entity.name.type</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#cccccc</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Types, constants and members</string>
+			<key>scope</key>
+			<string>storage.type.primitive, support.type, support.class, support.constant, constant, variable.other.member, variable.other.property, variable.other.constant, entity.name.function.member, entity.other.attribute-name</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#aaaaaa</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Strings and inline code</string>
+			<key>scope</key>
+			<string>string, constant.character, markup.raw, markup.inline.raw.string.markdown</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#b0978e</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Escapes and interpolation</string>
+			<key>scope</key>
+			<string>constant.character.escape, punctuation.definition.interpolation</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#686868</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Keywords, parameters and annotations</string>
+			<key>scope</key>
+			<string>keyword, storage, variable.parameter, variable.language, support.variable, storage.type.annotation, entity.name.function.decorator, punctuation.definition.annotation</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#8e8e8e</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Punctuation and operators</string>
+			<key>scope</key>
+			<string>punctuation, keyword.operator, meta.delimiter</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#686868</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Function calls</string>
+			<key>scope</key>
+			<string>variable.function, meta.function-call entity.name.function, meta.function-call variable.function, meta.method-call entity.name.function</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#8e8e8e</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Built-in functions</string>
+			<key>scope</key>
+			<string>support.function</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#686868</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Function definitions</string>
+			<key>scope</key>
+			<string>entity.name.function</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#d97757</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Comments and docstrings</string>
+			<key>scope</key>
+			<string>comment, string.quoted.docstring, string.documentation, string.quoted.docblock</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#7a7a7a</string>
+				<key>fontStyle</key>
+				<string>italic</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Comment delimiters</string>
+			<key>scope</key>
+			<string>punctuation.definition.comment</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#7a7a7a</string>
+				<key>fontStyle</key>
+				<string>italic</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Headings and task markers</string>
+			<key>scope</key>
+			<string>markup.heading, entity.name.section, comment keyword.other.todo, comment storage.type.class.todo</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#e6e6e6</string>
+				<key>fontStyle</key>
+				<string>bold</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Bold Markdown</string>
+			<key>scope</key>
+			<string>markup.bold</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#e6e6e6</string>
+				<key>fontStyle</key>
+				<string>bold</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Emphasized Markdown</string>
+			<key>scope</key>
+			<string>markup.italic</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#cccccc</string>
+				<key>fontStyle</key>
+				<string>italic</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Markdown links</string>
+			<key>scope</key>
+			<string>markup.underline.link, string.other.link, meta.link.inline markup.underline</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#aaaaaa</string>
+				<key>fontStyle</key>
+				<string>underline</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Markdown quotes and list markers</string>
+			<key>scope</key>
+			<string>markup.quote, markup.list.numbered.markdown, markup.list.unnumbered.markdown, markup.list.bullet.markdown, punctuation.definition.list_item.markdown</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#7a7a7a</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Diff additions</string>
+			<key>scope</key>
+			<string>markup.inserted, diff.inserted</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#e6e6e6</string>
+				<key>background</key>
+				<string>#2d2d2d</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Diff changes</string>
+			<key>scope</key>
+			<string>markup.changed, diff.changed</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#aaaaaa</string>
+				<key>background</key>
+				<string>#252525</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Diff deletions</string>
+			<key>scope</key>
+			<string>markup.deleted, diff.deleted</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#8e8e8e</string>
+				<key>background</key>
+				<string>#181818</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>
